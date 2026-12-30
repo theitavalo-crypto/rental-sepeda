@@ -1,1 +1,262 @@
-<!DOCTYPE html>            loading="lazy"          />        </div>        <div class="bike-body">          <h3>E-Bike Urban</h3>          <p>Sepeda listrik modern, cepat, dan ramah lingkungan.</p>          <div class="bike-price">Rp 70.000 <small>/ jam</small></div>          <button class="btn-outline" data-wa="Saya tertarik dengan E-Bike Urban">Sewa Sekarang</button>        </div>      </div>      <!-- Kids Explorer (Sepeda Anak - sepeda-anak.png) -->      <div class="bike-card">        <div class="bike-img">          <span class="badge">Anak</span>          <img            src="sepeda-anak.png"            alt="Sepeda anak Kids Explorer"            loading="lazy"          />        </div>        <div class="bike-body">          <h3>Kids Explorer</h3>          <p>Sepeda anak yang aman dan menyenangkan untuk keluarga.</p>          <div class="bike-price">Rp 18.000 <small>/ jam</small></div>          <button class="btn-outline" data-wa="Saya tertarik dengan Kids Explorer">Sewa Sekarang</button>        </div>      </div>    </div>  </section>  <!-- ===== HARGA SEWA ===== -->  <section id="harga" class="pricing-section">    <div class="section-title">      <h2>Harga <span class="highlight">Sewa</span> per Jam</h2>      <p>Transparan, fleksibel, dan tanpa biaya tersembunyi.</p>    </div>    <div class="pricing-grid">      <!-- Basic -->      <div class="price-card">        <div class="price-img">          <img            src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?q=80&w=600&auto=format&fit=crop"            alt="Sepeda kota paket Basic"            loading="lazy"          />        </div>        <h3>Basic</h3>        <div class="price-amount">25K<span>/jam</span></div>        <div class="price-desc">City Cruiser / Kids</div>        <ul>          <li><i class="fas fa-check"></i> Helm standar</li>          <li><i class="fas fa-check"></i> Kunci sepeda</li>          <li><i class="fas fa-check"></i> Asuransi dasar</li>        </ul>        <button class="btn-primary" data-wa="Halo, saya ingin sewa paket Basic">Pilih Paket</button>      </div>      <!-- Pro (Sepeda Gunung) -->      <div class="price-card">        <div class="price-img">          <img            src="sepeda-gunung.png"
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rental Sepeda · Modern Bike Rental</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fas fa-bicycle"></i>
+        RENTAL<span>SEPEDA</span>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#hero">Beranda</a></li>
+        <li><a href="#koleksi">Sepeda</a></li>
+        <li><a href="#harga">Harga</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+
+      <button class="btn-outline" data-wa="Halo Rental Sepeda, saya ingin bertanya tentang penyewaan.">
+        <i class="fas fa-headset"></i> Bantuan
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+    <div class="hero-left">
+      <h1>Jelajahi kota dengan <span>sepeda</span> favoritmu</h1>
+      <p>Rental sepeda modern, bebas macet, dan ramah lingkungan. Sewa per jam, harian, atau mingguan dengan harga terjangkau.</p>
+
+      <button class="btn-primary" data-wa="Halo Rental Sepeda, saya ingin menyewa sepeda.">
+        <i class="fab fa-whatsapp"></i> Pesan via WhatsApp
+      </button>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">150+</span>
+          <span class="stat-label">Sepeda siap pakai</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">4.9★</span>
+          <span class="stat-label">Rating pelanggan</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number">24/7</span>
+          <span class="stat-label">Layanan darurat</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1571068316344-75bc76f77890?q=80&w=1200&auto=format&fit=crop"
+          alt="Modern bicycle"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== KOLEKSI SEPEDA ===== -->
+  <section id="koleksi" class="bikes-section">
+    <div class="section-title">
+      <h2>Koleksi <span class="highlight">Sepeda</span> Kami</h2>
+      <p>Pilih sepeda yang sesuai dengan gaya dan kebutuhan perjalananmu.</p>
+    </div>
+
+    <div class="bike-grid">
+
+      <!-- City Cruiser (Sepeda Kota) -->
+      <div class="bike-card">
+        <div class="bike-img">
+          <span class="badge">Kota</span>
+          <img
+            src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?q=80&w=800&auto=format&fit=crop"
+            alt="Sepeda kota City Cruiser"
+            loading="lazy"
+          />
+        </div>
+        <div class="bike-body">
+          <h3>City Cruiser</h3>
+          <p>Nyaman untuk jalan santai dan commuting di dalam kota.</p>
+          <div class="bike-price">Rp 25.000 <small>/ jam</small></div>
+          <button class="btn-outline" data-wa="Saya tertarik dengan City Cruiser">Sewa Sekarang</button>
+        </div>
+      </div>
+
+      <!-- Mountain Trail (Sepeda Gunung - assets/sepeda-gunung.png) -->
+      <div class="bike-card">
+        <div class="bike-img">
+          <span class="badge">Gunung</span>
+          <img
+            src="assets/sepeda-gunung.png"
+            alt="Sepeda gunung Mountain Trail"
+            loading="lazy"
+          />
+        </div>
+        <div class="bike-body">
+          <h3>Mountain Trail</h3>
+          <p>Tangguh untuk medan berbukit dan jalur off-road ringan.</p>
+          <div class="bike-price">Rp 45.000 <small>/ jam</small></div>
+          <button class="btn-outline" data-wa="Saya tertarik dengan Mountain Trail">Sewa Sekarang</button>
+        </div>
+      </div>
+
+      <!-- E-Bike Urban (Sepeda Listrik - assets/sepeda-listrik.png) -->
+      <div class="bike-card">
+        <div class="bike-img">
+          <span class="badge">Listrik</span>
+          <img
+            src="assets/sepeda-listrik.png"
+            alt="Sepeda listrik E-Bike Urban"
+            loading="lazy"
+          />
+        </div>
+        <div class="bike-body">
+          <h3>E-Bike Urban</h3>
+          <p>Sepeda listrik modern, cepat, dan ramah lingkungan.</p>
+          <div class="bike-price">Rp 70.000 <small>/ jam</small></div>
+          <button class="btn-outline" data-wa="Saya tertarik dengan E-Bike Urban">Sewa Sekarang</button>
+        </div>
+      </div>
+
+      <!-- Kids Explorer (Sepeda Anak - assets/sepeda-anak.png) -->
+      <div class="bike-card">
+        <div class="bike-img">
+          <span class="badge">Anak</span>
+          <img
+            src="assets/sepeda-anak.png"
+            alt="Sepeda anak Kids Explorer"
+            loading="lazy"
+          />
+        </div>
+        <div class="bike-body">
+          <h3>Kids Explorer</h3>
+          <p>Sepeda anak yang aman dan menyenangkan untuk keluarga.</p>
+          <div class="bike-price">Rp 18.000 <small>/ jam</small></div>
+          <button class="btn-outline" data-wa="Saya tertarik dengan Kids Explorer">Sewa Sekarang</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== HARGA SEWA ===== -->
+  <section id="harga" class="pricing-section">
+    <div class="section-title">
+      <h2>Harga <span class="highlight">Sewa</span> per Jam</h2>
+      <p>Transparan, fleksibel, dan tanpa biaya tersembunyi.</p>
+    </div>
+
+    <div class="pricing-grid">
+
+      <!-- Basic -->
+      <div class="price-card">
+        <div class="price-img">
+          <img
+            src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?q=80&w=600&auto=format&fit=crop"
+            alt="Sepeda kota paket Basic"
+            loading="lazy"
+          />
+        </div>
+        <h3>Basic</h3>
+        <div class="price-amount">25K<span>/jam</span></div>
+        <div class="price-desc">City Cruiser / Kids</div>
+        <ul>
+          <li><i class="fas fa-check"></i> Helm standar</li>
+          <li><i class="fas fa-check"></i> Kunci sepeda</li>
+          <li><i class="fas fa-check"></i> Asuransi dasar</li>
+        </ul>
+        <button class="btn-primary" data-wa="Halo, saya ingin sewa paket Basic">Pilih Paket</button>
+      </div>
+
+      <!-- Pro (Sepeda Gunung) -->
+      <div class="price-card">
+        <div class="price-img">
+          <img
+            src="assets/sepeda-gunung.png"
+            alt="Sepeda gunung paket Pro"
+            loading="lazy"
+          />
+        </div>
+        <h3>Pro</h3>
+        <div class="price-amount">45K<span>/jam</span></div>
+        <div class="price-desc">Mountain Trail</div>
+        <ul>
+          <li><i class="fas fa-check"></i> Helm pro + sarung tangan</li>
+          <li><i class="fas fa-check"></i> Kunci ganda</li>
+          <li><i class="fas fa-check"></i> Asuransi kecelakaan</li>
+          <li><i class="fas fa-check"></i> Bonus air mineral</li>
+        </ul>
+        <button class="btn-primary" data-wa="Halo, saya ingin sewa paket Pro">Pilih Paket</button>
+      </div>
+
+      <!-- Electric (Sepeda Listrik) -->
+      <div class="price-card">
+        <div class="price-img">
+          <img
+            src="assets/sepeda-listrik.png"
+            alt="Sepeda listrik paket Electric"
+            loading="lazy"
+          />
+        </div>
+        <h3>Electric</h3>
+        <div class="price-amount">70K<span>/jam</span></div>
+        <div class="price-desc">E-Bike Urban</div>
+        <ul>
+          <li><i class="fas fa-check"></i> Helm premium</li>
+          <li><i class="fas fa-check"></i> Charger portabel</li>
+          <li><i class="fas fa-check"></i> Asuransi lengkap</li>
+          <li><i class="fas fa-check"></i> Dukungan darurat 24/7</li>
+        </ul>
+        <button class="btn-primary" data-wa="Halo, saya ingin sewa paket Electric">Pilih Paket</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CTA WHATSAPP ===== -->
+  <section id="kontak" class="cta-section">
+    <div class="cta-content">
+      <h2>Siap menjelajah dengan sepeda?</h2>
+      <p>Pesan langsung melalui WhatsApp, tim kami siap membantu 24/7.</p>
+      <button class="cta-btn" data-wa="Halo Rental Sepeda, saya ingin memesan sepeda sekarang.">
+        <i class="fab fa-whatsapp"></i> Chat via WhatsApp
+      </button>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="logo">
+      <i class="fas fa-bicycle"></i>
+      RENTAL<span>SEPEDA</span>
+    </div>
+    <div>© 2025 Rental Sepeda. Semua hak dilindungi.</div>
+    <div>
+      <i class="fas fa-phone-alt" style="color: var(--green);"></i> 0812-3456-7890
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
